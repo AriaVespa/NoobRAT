@@ -1,0 +1,4 @@
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobClient\bin\x64\Release\NoobClient.exe
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobClient\obj\x64\Release\NoobClient.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobClient\obj\x64\Release\NoobClient.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobClient\obj\x64\Release\NoobClient.exe

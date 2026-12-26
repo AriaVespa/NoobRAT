@@ -1,0 +1,4 @@
+C:\Users\ASUS\Desktop\NoobRAT\done\NoobBuilder.exe
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobBuilder\obj\x64\Release\NoobBuilder.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobBuilder\obj\x64\Release\NoobBuilder.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\NoobRAT\src\NoobBuilder\obj\x64\Release\NoobBuilder.exe
